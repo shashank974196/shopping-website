@@ -1,0 +1,11 @@
+.wishlist-page { max-width: var(--max-width); margin: 0 auto; padding: 24px; }
+.wishlist-title { font-size: 20px; font-weight: 800; margin-bottom: 24px; text-transform: uppercase; letter-spacing: .5px; }
+.wishlist-title span { font-weight: 400; color: var(--text-mid); }
+.wishlist-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.wishlist-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 60vh; gap: 12px; text-align: center; padding: 40px; }
+.wishlist-empty span { font-size: 72px; margin-bottom: 8px; }
+.wishlist-empty h2 { font-size: 22px; font-weight: 700; }
+.wishlist-empty p  { color: var(--text-mid); font-size: 15px; }
+.wishlist-empty a  { margin-top: 12px; padding: 13px 36px; font-size: 15px; }
+@media (max-width: 1024px) { .wishlist-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px)  { .wishlist-grid { grid-template-columns: repeat(2, 1fr); } }

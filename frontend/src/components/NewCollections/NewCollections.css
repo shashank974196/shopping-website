@@ -1,0 +1,7 @@
+.new-collections { padding: 40px 0 20px; }
+.new-collections-inner { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+.new-collections-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 24px; }
+.product-skeleton { aspect-ratio: 3/4; border-radius: var(--radius-sm); }
+@media (max-width: 1024px) { .new-collections-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px)  { .new-collections-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+@media (max-width: 400px)  { .new-collections-grid { grid-template-columns: 1fr 1fr; gap: 10px; } }

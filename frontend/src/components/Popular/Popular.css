@@ -1,0 +1,8 @@
+.popular { padding: 40px 0; background: #FAFAFA; }
+.popular-inner { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+.popular-tabs { display: flex; justify-content: center; gap: 8px; margin: 24px 0; flex-wrap: wrap; }
+.popular-tab { padding: 9px 28px; border-radius: 24px; font-size: 14px; font-weight: 700; border: 1.5px solid var(--border); color: var(--text-mid); background: #fff; cursor: pointer; transition: var(--transition); text-transform: capitalize; }
+.popular-tab:hover { border-color: var(--primary); color: var(--primary); }
+.popular-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.popular-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+@media (max-width: 768px) { .popular-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
